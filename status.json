@@ -1,18 +1,18 @@
 {
-  "ts": "2026-11-27T18:50:40Z",
+  "ts": "2026-11-29T12:34:51Z",
   "host": "MacMini",
-  "free_gb": 31.8,
-  "serve_pid": "45952",
-  "serve_heartbeat": "2026-11-27T18:50:13.167346+00:00",
-  "tick_heartbeat": "2026-11-27T19:42:52.581232+01:00",
+  "free_gb": 33.6,
+  "serve_pid": "718",
+  "serve_heartbeat": "2026-11-27T19:46:46.598112+00:00",
+  "tick_heartbeat": "2026-11-27T20:43:00.554357+01:00",
   "head": "dd3eca7",
   "claude_cli": "2.1.318",
-  "llm_dzis": {"wywolania": 7, "koszt_usd": 5.5140},
+  "llm_dzis": {"wywolania": 0, "koszt_usd": 0.0000},
   "autodeploy_fatal_ts": "-",
   "autodeploy_fatal_nowe": "0",
   "autodeploy_fatal_od": "-",
   "alarm_p1_ts": "-",
   "alarm_p1": "-",
   "alarm_p1_aktywny": "nie",
-  "plisty_rozjazd": "0"
+  "plisty_rozjazd": "stary"
 }
